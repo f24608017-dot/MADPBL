@@ -58,12 +58,15 @@
         android:layout_height="wrap_content"
         android:layout_marginHorizontal="16dp"
         android:layout_marginTop="12dp"
+        android:textColorHint="#A0A0A0"
+        app:hintTextColor="#A0A0A0"
         android:hint="Enter First and Last Name">
 
         <com.google.android.material.textfield.TextInputEditText
             android:id="@+id/Name_SignUp"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
+            android:background="#222222"
             android:inputType="textEmailAddress" />
 
     </com.google.android.material.textfield.TextInputLayout>
@@ -82,12 +85,15 @@
         android:layout_height="wrap_content"
         android:layout_marginHorizontal="16dp"
         android:layout_marginTop="12dp"
+        android:textColorHint="#A0A0A0"
+        app:hintTextColor="#A0A0A0"
         android:hint="Enter Email">
 
         <com.google.android.material.textfield.TextInputEditText
             android:id="@+id/etEmailAddress_SignUp"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
+            android:background="#222222"
             android:inputType="textEmailAddress" />
 
     </com.google.android.material.textfield.TextInputLayout>
@@ -106,44 +112,78 @@
         android:layout_marginHorizontal="16dp"
         android:layout_marginTop="12dp"
         android:hint="Password"
-        app:endIconMode="password_toggle">
+        android:textColorHint="#A0A0A0"
+        app:hintTextColor="#A0A0A0"
+        app:endIconMode="password_toggle"
+        app:endIconTint="#A0A0A0">
 
         <com.google.android.material.textfield.TextInputEditText
             android:id="@+id/etPassword_SignUp"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
+            android:background="#222222"
+            android:inputType="textPassword" />
+
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <com.google.android.material.textview.MaterialTextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Confirm Password"
+        android:layout_marginStart="20sp"/>
+
+    <com.google.android.material.textfield.TextInputLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="16dp"
+        android:layout_marginTop="12dp"
+        android:hint="Confirm Password"
+        android:textColorHint="#A0A0A0"
+        app:hintTextColor="#A0A0A0"
+        app:endIconMode="password_toggle"
+        app:endIconTint="#A0A0A0">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/etCPassword_SignUp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#222222"
             android:inputType="textPassword" />
 
     </com.google.android.material.textfield.TextInputLayout>
 
     <!--Button-->
 
-<com.google.android.material.button.MaterialButton
-    android:layout_width="wrap_content"
-    android:layout_height="wrap_content"
-    android:id="@+id/btnSignUp"
-    android:text="Create Account"
-    android:layout_gravity="center_horizontal"/>
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnSignUp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:text="Create Account"
+        app:backgroundTint="#F5A623" />
 
     <com.google.android.material.textview.MaterialTextView
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:text="OR"
-        android:layout_marginStart="20sp"/>
+        android:layout_marginRight="30dp"
+        android:layout_gravity="center"
+        android:layout_marginStart="2dp"/>
 
     <com.google.android.material.textview.MaterialTextView
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:text="Sign up with"
-        android:layout_marginStart="20sp"/>
+        android:layout_gravity="center"/>
 
     <com.google.android.material.button.MaterialButton
+        android:id="@+id/GoogleSignUp"
         style="?attr/materialButtonTonalStyle"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:id="@+id/GoogleSignUp"
+        android:layout_gravity="center_horizontal"
         android:text="Google"
-        android:layout_gravity="center_horizontal"/>
+        app:backgroundTint="#F5A623" />
 
 
 </LinearLayout>
