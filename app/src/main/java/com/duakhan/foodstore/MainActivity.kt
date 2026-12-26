@@ -18,9 +18,15 @@ class MainActivity : AppCompatActivity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+
         enableEdgeToEdge()
         setContentView(R.layout.activity_main)
-
+        val goToLogin = findViewById<android.widget.TextView>(R.id.GoToLogin)
+        goToLogin.setOnClickListener {
+            val intent = android.content.Intent(this, LoginActivity::class.java)
+            startActivity(intent)
+            finish()
+        }
         auth = FirebaseAuth.getInstance()
         storing = FirebaseFirestore.getInstance()
 
