@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:title="Login"
+        android:icon="@drawable/home"
+        android:id="@+id/LoginOfMenu"
+        />
+
+    <item
+        android:id="@+id/signUpOfMenu"
+        android:title="Sign Up"
+        android:icon="@drawable/person_dp"
+        />
+    <item
+        android:id="@+id/message"
+        android:title="Messages"
+        android:icon="@drawable/chat"
+        />
+    <item
+        android:id="@+id/settings"
+        android:icon="@drawable/settings"
+        android:title="Settings"
+        />
+</menu>
