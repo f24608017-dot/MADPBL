@@ -8,10 +8,10 @@
     android:background="@color/store_bg_primary"
     tools:context=".ui.cart.CartActivity">
 
-    <!-- Top App Bar -->
     <LinearLayout
         android:id="@+id/layoutCartHeader"
         android:layout_width="0dp"
+        android:background="#000000"
         android:layout_height="wrap_content"
         android:gravity="center_vertical"
         android:orientation="horizontal"
@@ -23,6 +23,7 @@
 
         <ImageButton
             android:id="@+id/btnBack"
+            app:tint="#FFFFFF"
             android:layout_width="48dp"
             android:layout_height="48dp"
             android:background="?attr/selectableItemBackgroundBorderless"
@@ -30,7 +31,7 @@
             android:padding="12dp"
             android:scaleType="centerInside"
             android:src="@drawable/ic_store_back"
-            app:tint="@color/store_text_primary" />
+             />
 
         <TextView
             android:layout_width="0dp"
@@ -38,12 +39,11 @@
             android:layout_marginStart="8dp"
             android:layout_weight="1"
             android:text="@string/store_cart_title"
-            android:textColor="@color/store_text_primary"
+            android:textColor="#FFFFFF"
             android:textSize="20sp"
             android:textStyle="bold" />
     </LinearLayout>
 
-    <!-- Empty Cart State -->
     <ScrollView
         android:id="@+id/layoutEmptyCart"
         android:layout_width="0dp"
@@ -103,7 +103,6 @@
         </LinearLayout>
     </ScrollView>
 
-    <!-- Populated Cart State -->
     <androidx.constraintlayout.widget.ConstraintLayout
         android:id="@+id/layoutCartContent"
         android:layout_width="0dp"
@@ -227,7 +226,7 @@
                     android:layout_width="match_parent"
                     android:layout_height="52dp"
                     android:layout_marginTop="16dp"
-                    android:text="@string/store_place_order"
+                    android:text="Proceed to Checkout"
                     android:textAllCaps="false"
                     android:textColor="@color/store_text_on_amber"
                     android:textSize="16sp"

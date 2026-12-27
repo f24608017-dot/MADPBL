@@ -21,10 +21,13 @@ class SplashScreen : AppCompatActivity() {
                     splash.iconView.rotation = it.animatedValue as Float
                 }
                 rotationAnimator.doOnEnd {
-                    startActivity(Intent(this@SplashScreen, MainActivity::class.java))
+                    startActivity(Intent(this@SplashScreen,
+                        MainActivity::class.java))
                     splash.remove()
-                    if (android.os.Build.VERSION.SDK_INT >= android.os.Build.VERSION_CODES.UPSIDE_DOWN_CAKE) {
-                        overrideActivityTransition(OVERRIDE_TRANSITION_OPEN, 0, 0)
+                    if (android.os.Build.VERSION.SDK_INT >=
+                        android.os.Build.VERSION_CODES.UPSIDE_DOWN_CAKE) {
+                        overrideActivityTransition(OVERRIDE_TRANSITION_OPEN,
+                            0, 0)
                     } else {
                         @Suppress("DEPRECATION")
                         overridePendingTransition(0, 0)
@@ -34,11 +37,11 @@ class SplashScreen : AppCompatActivity() {
                 rotationAnimator.start()
             }
         }
-
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
         setContentView(R.layout.activity_splash_screen)
-        ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main)) { v, insets ->
+        ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main))
+        { v, insets ->
             val systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars())
             v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom)
             insets

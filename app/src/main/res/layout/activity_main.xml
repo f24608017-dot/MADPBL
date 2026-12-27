@@ -6,6 +6,7 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:orientation="vertical"
+    tools:theme="@style/Base.Theme.FoodStore"
     tools:context=".MainActivity">
 <!-- Logo -->
     <com.google.android.material.appbar.MaterialToolbar
@@ -63,6 +64,7 @@
 
         <com.google.android.material.textfield.TextInputEditText
             android:id="@+id/Name_SignUp"
+            android:textColor="#FFFFFF"
             android:background="#222222"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -88,6 +90,7 @@
 
         <com.google.android.material.textfield.TextInputEditText
             android:id="@+id/etEmailAddress_SignUp"
+            android:textColor="#FFFFFF"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:background="#222222"
@@ -119,6 +122,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:background="#222222"
+            android:textColor="#FFFFFF"
             android:inputType="textPassword" />
 
     </com.google.android.material.textfield.TextInputLayout>
@@ -143,6 +147,7 @@
         <com.google.android.material.textfield.TextInputEditText
             android:id="@+id/etCPassword_SignUp"
             android:layout_width="match_parent"
+            android:textColor="#FFFFFF"
             android:layout_height="wrap_content"
             android:background="#222222"
             android:inputType="textPassword" />

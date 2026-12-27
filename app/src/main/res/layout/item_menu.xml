@@ -16,7 +16,6 @@
         android:layout_height="wrap_content"
         android:orientation="vertical">
 
-        <!-- Hero Food Photo + Gradient Scrim + Floating Badge -->
         <FrameLayout
             android:layout_width="match_parent"
             android:layout_height="160dp">

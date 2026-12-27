@@ -1,15 +1,22 @@
 package com.duakhan.foodstore.ui.menu
 
+import com.duakhan.foodstore.LoginActivity
+import com.duakhan.foodstore.MainActivity
 import android.content.Intent
 import android.os.Bundle
 import android.view.View
 import android.widget.FrameLayout
 import android.widget.TextView
+import android.widget.Toast
 import androidx.activity.enableEdgeToEdge
+import androidx.appcompat.app.ActionBarDrawerToggle
 import androidx.appcompat.app.AppCompatActivity
+import androidx.appcompat.widget.Toolbar
+import androidx.core.view.GravityCompat
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowCompat
 import androidx.core.view.WindowInsetsCompat
+import androidx.drawerlayout.widget.DrawerLayout
 import androidx.recyclerview.widget.LinearLayoutManager
 import androidx.recyclerview.widget.RecyclerView
 import com.duakhan.foodstore.R
@@ -19,11 +26,14 @@ import com.duakhan.foodstore.ui.cart.CartActivity
 import com.google.android.material.button.MaterialButton
 import com.google.android.material.card.MaterialCardView
 import com.google.android.material.chip.ChipGroup
+import com.google.android.material.navigation.NavigationView
 
-/**
- * Listing screen displaying MAD Foods categories, menu items, and live cart summary bar.
- */
 class MenuActivity : AppCompatActivity() {
+
+    private lateinit var drawerLayout: DrawerLayout
+    private lateinit var toolbar: Toolbar
+    private lateinit var navView: NavigationView
+    private lateinit var toggle: ActionBarDrawerToggle
 
     private lateinit var rvMenu: RecyclerView
     private lateinit var chipGroupCategories: ChipGroup
@@ -51,6 +61,7 @@ class MenuActivity : AppCompatActivity() {
         }
 
         bindViews()
+        setupNavigationDrawer()
         setupRecyclerView()
         setupCategoryChips()
         setupCartNavigation()
@@ -63,12 +74,47 @@ class MenuActivity : AppCompatActivity() {
     }
 
     private fun bindViews() {
+        drawerLayout = findViewById(R.id.drawerLayout)
+        toolbar = findViewById(R.id.toolBar)
+        navView = findViewById(R.id.navView)
+
         rvMenu = findViewById(R.id.rvMenu)
         chipGroupCategories = findViewById(R.id.chipGroupCategories)
         tvCartBadge = findViewById(R.id.tvCartBadge)
         cardBottomCartBar = findViewById(R.id.cardBottomCartBar)
         tvBottomCartCount = findViewById(R.id.tvBottomCartCount)
         tvBottomCartSubtotal = findViewById(R.id.tvBottomCartSubtotal)
+    }
+
+    private fun setupNavigationDrawer() {
+        setSupportActionBar(toolbar)
+        supportActionBar?.setDisplayShowTitleEnabled(false)
+
+        toggle = ActionBarDrawerToggle(
+            this,
+            drawerLayout,
+            toolbar,
+            R.string.open_drawer,
+            R.string.close_drawer
+        )
+        drawerLayout.addDrawerListener(toggle)
+        toggle.syncState()
+
+        navView.setNavigationItemSelectedListener { item ->
+            when (item.itemId) {
+                R.id.LoginOfMenu -> {
+                    startActivity(Intent(this, LoginActivity::class.java))
+                }
+                R.id.signUpOfMenu -> {
+                    startActivity(Intent(this, MainActivity::class.java))
+                }
+                R.id.cartOfMenu -> {
+                    startActivity(Intent(this, CartActivity::class.java))
+                }
+            }
+            drawerLayout.closeDrawer(GravityCompat.START)
+            true
+        }
     }
 
     private fun setupRecyclerView() {

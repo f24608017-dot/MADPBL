@@ -15,26 +15,21 @@
             android:name=".SplashScreen"
             android:exported="true"
             android:theme="@style/Theme.FoodStore"
-            android:windowSoftInputMode="adjustResize" >
-        <intent-filter>
-            <action android:name="android.intent.action.MAIN" />
-
-            <category android:name="android.intent.category.LAUNCHER" />
-        </intent-filter>
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
         </activity>
 
         <activity
             android:name=".MainActivity"
             android:exported="true"
             android:windowSoftInputMode="adjustResize">
-
         </activity>
+
         <activity
             android:name=".LoginActivity"
-            android:exported="false"
-            android:windowSoftInputMode="adjustResize" />
-        <activity
-            android:name=".NavigationView"
             android:exported="true"
             android:windowSoftInputMode="adjustResize" />
         <activity
@@ -42,11 +37,14 @@
             android:exported="true" />
         <activity
             android:name=".ui.cart.CartActivity"
-            android:exported="false" />
+            android:exported="true" />
         <activity
             android:name=".ui.order.OrderConfirmationActivity"
-            android:exported="false" />
-
+            android:exported="true" />
+        <activity
+            android:name=".ClientBased"
+            android:exported="true"
+            android:windowSoftInputMode="adjustResize" />
     </application>
 
 </manifest>

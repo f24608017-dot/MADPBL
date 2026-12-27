@@ -7,7 +7,7 @@
     android:layout_height="match_parent"
     android:orientation="vertical"
     tools:context=".LoginActivity">
-    <!-- Logo -->
+
     <com.google.android.material.appbar.MaterialToolbar
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
@@ -31,24 +31,26 @@
                 android:layout_height="wrap_content"
                 android:layout_gravity="center_vertical"
                 android:text="MAD Foods"
-                android:textColor="#FFFFFF"
+                android:textColor="#F6FFFFFF"
                 android:textSize="24sp"
                 android:textStyle="bold" />
 
         </LinearLayout>
     </com.google.android.material.appbar.MaterialToolbar>
 
-    <!--Text : Sign Up to get started -->
 
     <com.google.android.material.textview.MaterialTextView
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
+        android:paddingTop="20dp"
+        android:textSize="30sp"
         android:text="Login to get started"
         android:layout_marginStart="20dp"/>
 
     <com.google.android.material.textview.MaterialTextView
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
+        android:paddingTop="20dp"
         android:text="Email Address"
         android:layout_marginTop="12dp"
         android:layout_marginStart="20dp"/>
@@ -64,6 +66,7 @@
         <com.google.android.material.textfield.TextInputEditText
             android:id="@+id/etEmailAddress_Login"
             android:layout_width="match_parent"
+            android:textColor="#FFFFFF"
             android:layout_height="wrap_content"
             android:background="#222222"
             android:inputType="textEmailAddress" />
@@ -93,12 +96,11 @@
             android:id="@+id/etPassword_Login"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
+            android:textColor="#FFFFFF"
             android:background="#222222"
             android:inputType="textPassword" />
 
     </com.google.android.material.textfield.TextInputLayout>
-
-    <!--Button-->
 
     <com.google.android.material.button.MaterialButton
         android:id="@+id/btnLogin"
@@ -120,14 +122,14 @@
         android:background="?attr/selectableItemBackground"
         android:paddingVertical="12dp"
         android:layout_gravity="center"
-        android:layout_marginTop="20dp"/>
+        android:layout_marginTop="15dp"/>
 
     <com.google.android.material.textview.MaterialTextView
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:text="OR"
         android:layout_gravity="center"
-        android:layout_marginTop="40dp"
+        android:layout_marginTop="20dp"
         />
 
     <com.google.android.material.textview.MaterialTextView
@@ -155,7 +157,7 @@
         android:layout_height="wrap_content"
         android:layout_gravity="center_horizontal"
         android:textColor="#1A1A1A"
-        android:layout_marginTop="50dp"
+        android:layout_marginTop="30dp"
         android:layout_marginHorizontal="40dp"
         android:text="Create new account" />
 

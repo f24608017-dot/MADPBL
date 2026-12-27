@@ -12,14 +12,10 @@
         android:title="Sign Up"
         android:icon="@drawable/person_dp"
         />
+
     <item
-        android:id="@+id/message"
-        android:title="Messages"
-        android:icon="@drawable/chat"
-        />
-    <item
-        android:id="@+id/settings"
-        android:icon="@drawable/settings"
-        android:title="Settings"
-        />
+        android:id="@+id/cartOfMenu"
+        android:icon="@drawable/ic_store_cart"
+        android:title="Cart"/>
+
 </menu>

@@ -1,5 +1,5 @@
 package com.duakhan.foodstore.ui.cart
-
+import com.duakhan.foodstore.ClientBased
 import android.content.Intent
 import android.os.Bundle
 import android.view.View
@@ -14,12 +14,7 @@ import androidx.recyclerview.widget.LinearLayoutManager
 import androidx.recyclerview.widget.RecyclerView
 import com.duakhan.foodstore.R
 import com.duakhan.foodstore.data.CartManager
-import com.duakhan.foodstore.ui.order.OrderConfirmationActivity
 import com.google.android.material.button.MaterialButton
-
-/**
- * Displays active cart line items, price breakdown, empty state, and order placement trigger.
- */
 class CartActivity : AppCompatActivity() {
 
     private lateinit var layoutEmptyCart: View
@@ -35,7 +30,7 @@ class CartActivity : AppCompatActivity() {
         enableEdgeToEdge()
         WindowCompat.getInsetsController(window, window.decorView).apply {
             isAppearanceLightStatusBars = false
-            isAppearanceLightNavigationBars = false
+            isAppearanceLightNavigationBars = true
         }
         setContentView(R.layout.activity_cart)
 
@@ -85,12 +80,8 @@ class CartActivity : AppCompatActivity() {
 
         findViewById<MaterialButton>(R.id.btnPlaceOrder).setOnClickListener {
             if (CartManager.getItems().isEmpty()) return@setOnClickListener
-            val orderSummary = CartManager.placeOrder()
-            val intent = Intent(this, OrderConfirmationActivity::class.java).apply {
-                putExtra(OrderConfirmationActivity.EXTRA_ORDER_SUMMARY, orderSummary)
-            }
+            val intent = Intent(this, ClientBased::class.java)
             startActivity(intent)
-            finish()
         }
     }
 

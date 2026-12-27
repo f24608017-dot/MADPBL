@@ -20,9 +20,6 @@ import com.duakhan.foodstore.model.OrderSummary
 import com.duakhan.foodstore.ui.menu.MenuActivity
 import com.google.android.material.button.MaterialButton
 
-/**
- * Post-checkout screen showing order ID, ETA/distance, interactive 4-step tracker, and summary.
- */
 class OrderConfirmationActivity : AppCompatActivity() {
 
     private lateinit var tvOrderId: TextView
