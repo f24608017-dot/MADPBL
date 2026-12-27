@@ -33,6 +33,15 @@
             android:name=".LoginActivity"
             android:exported="false"
             android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".ui.menu.MenuActivity"
+            android:exported="true" />
+        <activity
+            android:name=".ui.cart.CartActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.order.OrderConfirmationActivity"
+            android:exported="false" />
 
     </application>
 
