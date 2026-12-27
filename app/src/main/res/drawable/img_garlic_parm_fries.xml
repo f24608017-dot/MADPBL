@@ -1,0 +1,51 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="200dp"
+    android:height="112dp"
+    android:viewportWidth="320"
+    android:viewportHeight="180">
+
+    <!-- Dark Backdrop -->
+    <path android:pathData="M0,0h320v180h-320z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:centerX="160"
+                android:centerY="92"
+                android:gradientRadius="165"
+                android:type="radial">
+                <item android:color="#2E2916" android:offset="0" />
+                <item android:color="#191914" android:offset="0.58" />
+                <item android:color="#121212" android:offset="1" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Shadow -->
+    <path
+        android:fillColor="#99080808"
+        android:pathData="M80,148a80,12 0 1,0 160,0a80,12 0 1,0 -160,0z" />
+
+    <!-- Golden Fries -->
+    <path
+        android:fillColor="#D99B26"
+        android:pathData="M102,48h14l10,58h-14zM126,34h14l6,72h-14zM154,28h14v78h-14zM182,36h14l-6,70h-14zM206,48h14l-10,58h-14z" />
+    <path
+        android:fillColor="#FAD161"
+        android:pathData="M114,40h13l8,64h-13zM140,30h13l3,74h-13zM168,32h13l-3,72h-13zM194,42h13l-8,62h-13z" />
+
+    <!-- Grated Parmesan Snow & Garlic Herbs -->
+    <path
+        android:fillColor="#FFF7DC"
+        android:pathData="M120,44a3,3 0 1,0 6,0a3,3 0 1,0 -6,0zM144,38a3.5,3.5 0 1,0 7,0a3.5,3.5 0 1,0 -7,0zM164,46a3,3 0 1,0 6,0a3,3 0 1,0 -6,0zM184,42a3.5,3.5 0 1,0 7,0a3.5,3.5 0 1,0 -7,0zM132,62a3,3 0 1,0 6,0a3,3 0 1,0 -6,0zM172,64a3,3 0 1,0 6,0a3,3 0 1,0 -6,0z" />
+    <path
+        android:fillColor="#66BB6A"
+        android:pathData="M134,48a2.5,2.5 0 1,0 5,0a2.5,2.5 0 1,0 -5,0zM156,54a2.5,2.5 0 1,0 5,0a2.5,2.5 0 1,0 -5,0zM178,52a2.5,2.5 0 1,0 5,0a2.5,2.5 0 1,0 -5,0zM148,70a2.5,2.5 0 1,0 5,0a2.5,2.5 0 1,0 -5,0z" />
+
+    <!-- Kraft Dark Tray -->
+    <path
+        android:fillColor="#2A2A2A"
+        android:pathData="M96,94h128l-14,52h-100z" />
+    <path
+        android:fillColor="#E6B84C"
+        android:pathData="M104,114h112v6h-112z" />
+</vector>

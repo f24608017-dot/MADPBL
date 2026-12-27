@@ -1,0 +1,89 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="200dp"
+    android:height="112dp"
+    android:viewportWidth="320"
+    android:viewportHeight="180">
+
+    <!-- Dark Moody Backdrop -->
+    <path android:pathData="M0,0h320v180h-320z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:centerX="160"
+                android:centerY="84"
+                android:gradientRadius="165"
+                android:type="radial">
+                <item android:color="#3B2512" android:offset="0" />
+                <item android:color="#1E1610" android:offset="0.55" />
+                <item android:color="#121212" android:offset="1" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Warm Table Shadow -->
+    <path
+        android:fillColor="#99080808"
+        android:pathData="M82,146a78,14 0 1,0 156,0a78,14 0 1,0 -156,0z" />
+
+    <!-- Bottom Brioche Bun -->
+    <path
+        android:fillColor="#C6762D"
+        android:pathData="M94,126h132c0,12 -10,20 -24,20h-84c-14,0 -24,-8 -24,-20z" />
+    <path
+        android:fillColor="#E39747"
+        android:pathData="M96,124h128c0,5 -8,8 -20,8h-88c-12,0 -20,-3 -20,-8z" />
+
+    <!-- Lower Smashed Beef Patty -->
+    <path
+        android:fillColor="#4A2516"
+        android:pathData="M86,109c0,-5 6,-9 14,-9h120c8,0 14,4 14,9s-5,10 -14,10h-120c-9,0 -14,-5 -14,-10z" />
+    <path
+        android:fillColor="#34180D"
+        android:pathData="M94,114h132v4h-132z" />
+
+    <!-- Melted Cheddar Layer 1 + Drips -->
+    <path
+        android:fillColor="#F5A623"
+        android:pathData="M88,99h144l-8,12l-16,-5l-18,14l-20,-13l-22,12l-18,-12l-22,11l-12,-9z" />
+    <path
+        android:fillColor="#FFCA4B"
+        android:pathData="M92,98h136v4h-136z" />
+
+    <!-- Upper Smashed Beef Patty -->
+    <path
+        android:fillColor="#592C19"
+        android:pathData="M88,85c0,-5 6,-9 14,-9h116c8,0 14,4 14,9s-5,10 -14,10h-116c-9,0 -14,-5 -14,-10z" />
+
+    <!-- Caramelized Onions & Smoky Sauce Ribbon -->
+    <path
+        android:fillColor="#D9682B"
+        android:pathData="M96,74c18,-4 38,4 58,0c20,-4 42,5 70,0v5c-24,4 -46,-3 -68,1c-22,4 -42,-3 -60,0z" />
+
+    <!-- Melted Cheddar Layer 2 -->
+    <path
+        android:fillColor="#F5A623"
+        android:pathData="M92,69h136l-10,13l-24,-7l-26,11l-22,-10l-26,10l-16,-8z" />
+
+    <!-- Toasted Brioche Crown -->
+    <path android:pathData="M92,69c0,-26 28,-43 68,-43s68,17 68,43z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="160"
+                android:endY="70"
+                android:startX="160"
+                android:startY="24"
+                android:type="linear">
+                <item android:color="#F0A854" android:offset="0" />
+                <item android:color="#C97324" android:offset="1" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Brioche Shine & Sesame Seeds -->
+    <path
+        android:fillColor="#44FFFFFF"
+        android:pathData="M114,40c18,-8 46,-9 72,-4c-20,-9 -54,-8 -72,4z" />
+    <path
+        android:fillColor="#FFF1C9"
+        android:pathData="M132,37a4,2.2 0 1,0 8,0a4,2.2 0 1,0 -8,0zM160,33a4,2.2 0 1,0 8,0a4,2.2 0 1,0 -8,0zM186,40a4,2.2 0 1,0 8,0a4,2.2 0 1,0 -8,0zM146,48a4,2.2 0 1,0 8,0a4,2.2 0 1,0 -8,0zM176,50a4,2.2 0 1,0 8,0a4,2.2 0 1,0 -8,0z" />
+</vector>

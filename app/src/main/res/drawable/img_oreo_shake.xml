@@ -1,0 +1,76 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="200dp"
+    android:height="112dp"
+    android:viewportWidth="320"
+    android:viewportHeight="180">
+
+    <!-- Dark Chocolate Backdrop -->
+    <path android:pathData="M0,0h320v180h-320z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:centerX="160"
+                android:centerY="92"
+                android:gradientRadius="165"
+                android:type="radial">
+                <item android:color="#332622" android:offset="0" />
+                <item android:color="#1A1616" android:offset="0.58" />
+                <item android:color="#121212" android:offset="1" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Shadow -->
+    <path
+        android:fillColor="#99080808"
+        android:pathData="M116,152a44,10 0 1,0 88,0a44,10 0 1,0 -88,0z" />
+
+    <!-- Straw -->
+    <path
+        android:fillColor="#F5A623"
+        android:pathData="M178,18l8,2l-16,120l-8,-2z" />
+
+    <!-- Glass Container -->
+    <path
+        android:fillColor="#2AFFFFFF"
+        android:pathData="M122,58h76l-10,92h-56z" />
+
+    <!-- Dark Chocolate Cookie Shake Body -->
+    <path android:pathData="M126,64h68l-8,82h-52z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="160"
+                android:endY="146"
+                android:startX="160"
+                android:startY="64"
+                android:type="linear">
+                <item android:color="#6D584D" android:offset="0" />
+                <item android:color="#2E211B" android:offset="1" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Cookie Crumbles Inside Shake -->
+    <path
+        android:fillColor="#181210"
+        android:pathData="M138,88a4,4 0 1,0 8,0a4,4 0 1,0 -8,0zM168,96a5,5 0 1,0 10,0a5,5 0 1,0 -10,0zM148,118a4,4 0 1,0 8,0a4,4 0 1,0 -8,0zM170,126a3.5,3.5 0 1,0 7,0a3.5,3.5 0 1,0 -7,0z" />
+
+    <!-- Whipped Cream Dome -->
+    <path
+        android:fillColor="#F5F2EE"
+        android:pathData="M126,64c0,-18 16,-28 34,-28s34,10 34,28z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M138,54c0,-12 10,-22 22,-22s22,10 22,22z" />
+
+    <!-- Cookie Wafer Garnish -->
+    <path
+        android:fillColor="#1D1918"
+        android:pathData="M130,36a14,14 0 1,0 28,0a14,14 0 1,0 -28,0z" />
+    <path
+        android:fillColor="#E0DCD7"
+        android:pathData="M134,36a10,10 0 1,0 20,0a10,10 0 1,0 -20,0z" />
+    <path
+        android:fillColor="#1D1918"
+        android:pathData="M136,36a8,8 0 1,0 16,0a8,8 0 1,0 -16,0z" />
+</vector>

@@ -1,0 +1,76 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="200dp"
+    android:height="112dp"
+    android:viewportWidth="320"
+    android:viewportHeight="180">
+
+    <!-- Fiery Dark Backdrop -->
+    <path android:pathData="M0,0h320v180h-320z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:centerX="160"
+                android:centerY="84"
+                android:gradientRadius="165"
+                android:type="radial">
+                <item android:color="#441614" android:offset="0" />
+                <item android:color="#221212" android:offset="0.58" />
+                <item android:color="#121212" android:offset="1" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Shadow -->
+    <path
+        android:fillColor="#99080808"
+        android:pathData="M84,146a76,13 0 1,0 152,0a76,13 0 1,0 -152,0z" />
+
+    <!-- Bottom Bun -->
+    <path
+        android:fillColor="#BD6E28"
+        android:pathData="M96,125h128c0,12 -10,19 -23,19h-82c-13,0 -23,-7 -23,-19z" />
+
+    <!-- Jalapeno Slaw & Pickles -->
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M90,115c10,-6 22,2 34,-3c14,-5 26,3 40,-2c15,-5 28,4 42,-1c10,-4 18,0 24,5l-4,8h-132z" />
+    <path
+        android:fillColor="#76D275"
+        android:pathData="M110,118a10,4 0 1,0 20,0a10,4 0 1,0 -20,0zM186,117a10,4 0 1,0 20,0a10,4 0 1,0 -20,0z" />
+
+    <!-- Crispy Spiced Chicken Fillet -->
+    <path
+        android:fillColor="#D96B27"
+        android:pathData="M82,98c2,-10 14,-15 28,-14c14,-4 30,-3 48,-2c18,-3 36,-3 54,1c14,-1 24,5 26,14c2,10 -6,17 -20,17h-116c-14,0 -22,-6 -20,-16z" />
+    <path
+        android:fillColor="#B24A16"
+        android:pathData="M96,95c6,-3 14,2 22,-1c9,-3 18,2 28,-1c10,-3 22,3 34,-1c10,-3 20,2 32,0v6c-12,3 -24,-2 -36,1c-12,3 -24,-2 -36,1c-12,3 -26,-2 -44,0z" />
+
+    <!-- Fiery Chili-Garlic Mayo Drizzle -->
+    <path
+        android:fillColor="#FF5238"
+        android:pathData="M96,80h128l-14,12l-18,-5l-20,11l-22,-9l-22,10l-18,-9z" />
+
+    <!-- Jalapeno Rings -->
+    <path
+        android:fillColor="#388E3C"
+        android:pathData="M120,76a10,4 0 1,0 20,0a10,4 0 1,0 -20,0zM178,75a10,4 0 1,0 20,0a10,4 0 1,0 -20,0z" />
+
+    <!-- Top Bun -->
+    <path android:pathData="M94,74c0,-25 26,-42 66,-42s66,17 66,42z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="160"
+                android:endY="75"
+                android:startX="160"
+                android:startY="30"
+                android:type="linear">
+                <item android:color="#ECA24B" android:offset="0" />
+                <item android:color="#C36D21" android:offset="1" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path
+        android:fillColor="#FFE7B3"
+        android:pathData="M138,44a3.5,2 0 1,0 7,0a3.5,2 0 1,0 -7,0zM168,40a3.5,2 0 1,0 7,0a3.5,2 0 1,0 -7,0zM188,50a3.5,2 0 1,0 7,0a3.5,2 0 1,0 -7,0z" />
+</vector>

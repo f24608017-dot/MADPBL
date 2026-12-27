@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="store_brand_name">MAD Foods</string>
+    <string name="store_brand_tagline">Smash Burgers • Loaded Fries • Craft Shakes</string>
+
+    <!-- Promo Banner -->
+    <string name="store_promo_kicker">SMASHED TO ORDER</string>
+    <string name="store_promo_title">Hot off the grill in 25 mins</string>
+    <string name="store_promo_pill">FRESH</string>
+
+    <!-- Categories -->
+    <string name="store_category_all">All</string>
+    <string name="store_category_burgers">Burgers</string>
+    <string name="store_category_fries">Fries</string>
+    <string name="store_category_drinks">Drinks</string>
+
+    <!-- Menu Screen -->
+    <string name="store_menu_section_title">Fresh Off The Grill</string>
+    <string name="store_add_button">Add +</string>
+    <string name="store_view_cart">View Cart</string>
+    <string name="store_price_pkr">%1$d PKR</string>
+    <string name="store_cart_items_count_one">%1$d item</string>
+    <string name="store_cart_items_count_other">%1$d items</string>
+
+    <!-- Cart Screen -->
+    <string name="store_cart_title">Your Cart</string>
+    <string name="store_cart_empty_title">Your cart is empty</string>
+    <string name="store_cart_empty_subtitle">Add a smash burger, loaded fries, or a chilled drink to get started.</string>
+    <string name="store_browse_menu">Browse Menu</string>
+    <string name="store_subtotal_label">Subtotal</string>
+    <string name="store_delivery_fee_label">Delivery Fee</string>
+    <string name="store_total_label">Total</string>
+    <string name="store_place_order">Place Order</string>
+    <string name="store_unit_price_pkr">%1$d PKR each</string>
+
+    <!-- Order Confirmation Screen -->
+    <string name="store_order_confirmed_title">Order Placed!</string>
+    <string name="store_order_confirmed_subtitle">Your MAD Foods order is locked in and firing up.</string>
+    <string name="store_order_id_format">Order %1$s</string>
+    <string name="store_eta_away_format">%1$s away</string>
+    <string name="store_distance_away_format">%1$.1f km away</string>
+    <string name="store_eta_label">Estimated Arrival</string>
+    <string name="store_tracker_title">Live Order Status</string>
+    <string name="store_step_placed">Order Placed</string>
+    <string name="store_step_preparing">Preparing</string>
+    <string name="store_step_on_the_way">On the Way</string>
+    <string name="store_step_delivered">Delivered</string>
+    <string name="store_simulate_next_step">Simulate Next Step</string>
+    <string name="store_order_delivered_done">Order Delivered</string>
+    <string name="store_order_summary_title">Order Summary</string>
+    <string name="store_order_item_qty_name">%1$dx %2$s</string>
+    <string name="store_back_to_menu">Back to Menu</string>
+
+    <!-- Content Descriptions -->
+    <string name="store_cd_brand_logo">MAD Foods burger logo</string>
+    <string name="store_cd_promo_visual">Fresh smashed burger promo visual</string>
+    <string name="store_cd_food_photo">%1$s food photo</string>
+    <string name="store_cd_open_cart">Open shopping cart</string>
+    <string name="store_cd_back">Go back</string>
+    <string name="store_cd_increase_qty">Increase quantity</string>
+    <string name="store_cd_decrease_qty">Decrease quantity</string>
+    <string name="store_cd_remove_item">Remove item from cart</string>
+    <string name="store_cd_empty_cart">Empty shopping bag</string>
+    <string name="store_cd_order_confirmed">Order confirmed</string>
+    <string name="store_cd_eta_clock">Estimated delivery time</string>
+    <string name="store_cd_distance_pin">Delivery distance</string>
+</resources>

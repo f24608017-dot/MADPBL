@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="store_bg_primary">#0D0D0D</color>
+    <color name="store_surface_card">#181818</color>
+    <color name="store_surface_elevated">#22201C</color>
+    <color name="store_surface_stroke">#2C2C2C</color>
+
+    <color name="store_text_primary">#FFFFFF</color>
+    <color name="store_text_secondary">#B0B0B0</color>
+    <color name="store_text_muted">#7A7A7A</color>
+
+    <color name="store_accent_amber">#F5A623</color>
+    <color name="store_accent_amber_tint">#33F5A623</color>
+    <color name="store_accent_amber_glow">#55F5A623</color>
+    <color name="store_text_on_amber">#0D0D0D</color>
+
+    <color name="store_badge_spicy_bg">#D32F2F</color>
+    <color name="store_badge_spicy_text">#FFFFFF</color>
+
+    <color name="store_status_done">#F5A623</color>
+    <color name="store_status_pending">#3A3A3A</color>
+    <color name="store_danger">#FF5252</color>
+</resources>

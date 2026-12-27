@@ -1,0 +1,73 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="200dp"
+    android:height="112dp"
+    android:viewportWidth="320"
+    android:viewportHeight="180">
+
+    <!-- Cool Dark Backdrop -->
+    <path android:pathData="M0,0h320v180h-320z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:centerX="160"
+                android:centerY="92"
+                android:gradientRadius="165"
+                android:type="radial">
+                <item android:color="#3F2114" android:offset="0" />
+                <item android:color="#191916" android:offset="0.58" />
+                <item android:color="#121212" android:offset="1" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Glass Shadow -->
+    <path
+        android:fillColor="#99080808"
+        android:pathData="M116,152a44,10 0 1,0 88,0a44,10 0 1,0 -88,0z" />
+
+    <!-- Straw -->
+    <path
+        android:fillColor="#F5A623"
+        android:pathData="M180,22l8,2l-18,116l-8,-2z" />
+
+    <!-- Blood Orange & Lime Slices -->
+    <path
+        android:fillColor="#FF5722"
+        android:pathData="M108,52a18,18 0 1,0 36,0a18,18 0 1,0 -36,0z" />
+    <path
+        android:fillColor="#FF8A65"
+        android:pathData="M113,52a13,13 0 1,0 26,0a13,13 0 1,0 -26,0z" />
+
+    <!-- Tall Glass Outline -->
+    <path
+        android:fillColor="#33FFFFFF"
+        android:pathData="M122,46h76l-10,104h-56z" />
+
+    <!-- Citrus Cooler Liquid -->
+    <path android:pathData="M126,64h68l-8,82h-52z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="160"
+                android:endY="146"
+                android:startX="160"
+                android:startY="64"
+                android:type="linear">
+                <item android:color="#FF9800" android:offset="0" />
+                <item android:color="#E64A19" android:offset="1" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Ice Cubes & Mint Leaf -->
+    <path
+        android:fillColor="#66FFFFFF"
+        android:pathData="M136,72h18v18h-18zM164,78h18v18h-18zM146,100h18v18h-18z" />
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M144,54c6,-10 18,-10 24,0c-6,8 -18,8 -24,0z" />
+
+    <!-- Fizz Bubbles -->
+    <path
+        android:fillColor="#99FFFFFF"
+        android:pathData="M142,126a3,3 0 1,0 6,0a3,3 0 1,0 -6,0zM174,116a2.5,2.5 0 1,0 5,0a2.5,2.5 0 1,0 -5,0zM158,134a2,2 0 1,0 4,0a2,2 0 1,0 -4,0z" />
+</vector>
